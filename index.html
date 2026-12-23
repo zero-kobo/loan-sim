@@ -225,5 +225,6 @@ h.textContent=(hide?"▶ ":"▼ ")+h.textContent.slice(2);
 [...c.children].forEach(e=>{if(e!==h)e.style.display=hide?"none":""})})});
 if("IntersectionObserver" in window)new IntersectionObserver(e=>document.getElementById("fx").classList.toggle("off",e[0].isIntersecting),{threshold:.15}).observe(document.getElementById("hero"));
 </script>
+<script src="/pr.js" defer></script>
 </body>
 </html>
